@@ -1,14 +1,23 @@
-# 🐬 Dolphin Social Network – Análisis de Datos Relacional
+# 🎮 Twitch Gamers Dataset
 
-Este proyecto explora una red social de delfines mediante técnicas de **explotación de datos** y **aprendizaje automático relacional**. El objetivo es descubrir patrones, relaciones sociales clave y estructuras de comunidad a partir de interacciones observadas entre individuos.
+Este dataset contiene información sobre usuarios de Twitch, incluyendo métricas de actividad, afiliación, idioma, y más. Es ideal para análisis de comportamiento de usuarios, predicción de afiliaciones, clasificación de cuentas activas/inactivas y modelos de crecimiento de visualizaciones.
 
 ## 📊 Dataset
 
-Utilizamos el dataset **"Dolphins"**, una red no dirigida basada en observaciones reales de asociaciones entre 62 delfines en Nueva Zelanda. El grafo representa conexiones sociales entre ellos, donde cada nodo es un delfín y cada arista indica una asociación frecuente.
+El dataset incluye datos tabulares de múltiples canales con los siguientes atributos:
 
-- Fuente: [Network Data Repository – Dolphins](https://public.websites.umich.edu/~mejn/netdata/)
-- Formato original: `.gml`
-- Transformado a: `CSV` para análisis relacional
+- `views`: Total de visualizaciones del canal.
+- `mature`: Si el canal está marcado como contenido para adultos (1 = sí, 0 = no).
+- `life_time`: Días de vida del canal (diferencia entre `created_at` y `updated_at`).
+- `created_at`: Fecha de creación del canal.
+- `updated_at`: Última fecha de actividad registrada.
+- `numeric_id`: Identificador numérico del canal.
+- `dead_account`: Indicador de si la cuenta está inactiva (1 = sí, 0 = no).
+- `language`: Idioma principal del canal (por ejemplo, EN, FR, JA).
+- `affiliate`: Si el canal es afiliado (1 = sí, 0 = no).
+
+Formato original: `.csv`  
+Fuente: Datos simulados para fines académicos y de análisis.
 
 ## 🎯 Objetivos
 
@@ -28,6 +37,5 @@ Posteriormente se expondrá como se ha trabajado.
 
 ## 🤝 Créditos
 
-D. Lusseau, The emergent properties of a dolphin social network,  Proc. R. Soc. London B (suppl.) 270, S186-S188 (2003).
-D. Lusseau, Evidence for social role in a dolphin social network,  Preprint q-bio/0607048 (http://arxiv.org/abs/q-bio.PE/0607048)
+Dataset escogido de la plataforma https://github.com/benedekrozemberczki/datasets
 
