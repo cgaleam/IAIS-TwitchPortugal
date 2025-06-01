@@ -1,4 +1,4 @@
-numeric_id,closeness_centrality
+node_id,closeness_centrality
 44891403,0.0
 61180621,0.0
 145109685,0.0
