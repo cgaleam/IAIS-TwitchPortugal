@@ -1,41 +1,36 @@
-# 🎮 Twitch Gamers Dataset
+Twitch Social Network - Portugal
+Este dataset representa la red social de usuarios de Twitch que transmiten en portugués, recopilada en mayo de 2018. Cada nodo representa un usuario de Twitch, y cada arista representa una amistad mutua entre streamers.
 
-Este dataset contiene información sobre usuarios de Twitch, incluyendo métricas de actividad, afiliación, idioma, y más. Es ideal para análisis de comportamiento de usuarios, predicción de afiliaciones, clasificación de cuentas activas/inactivas y modelos de crecimiento de visualizaciones.
+📊 Dataset
+Este dataset incluye datos tabulares de canales de Twitch que transmiten en portugués, con información relevante para predecir si un usuario es partner o no. Cada fila representa un canal, y las columnas contienen atributos numéricos y categóricos extraídos de su historial.
 
-## 📊 Dataset
+Atributos:
+id: Identificador único del canal (cadena de Twitch).
+days: Número de días que el canal ha estado activo (vida útil).
+mature: Indica si el canal está marcado como contenido para adultos (True = sí, False = no).
+views: Total de visualizaciones acumuladas del canal.
+partner: Etiqueta objetivo binaria que indica si el canal es partner de Twitch (True = sí, False = no).
+new_id: Identificador numérico asignado para representar el canal en la red (mapeo interno para modelos de grafos).
 
-El dataset incluye datos tabulares de múltiples canales con los siguientes atributos:
+Detalles:
+Formato: .csv
+Tamaño: 1,912 filas (canales), 6 columnas (atributos)
+Fuente: Datos extraídos de la red social de Twitch Portugal (mayo de 2018)
+Tarea supervisada: Clasificación binaria (partner)
 
-- `views`: Total de visualizaciones del canal.
-- `mature`: Si el canal está marcado como contenido para adultos (1 = sí, 0 = no).
-- `life_time`: Días de vida del canal (diferencia entre `created_at` y `updated_at`).
-- `created_at`: Fecha de creación del canal.
-- `updated_at`: Última fecha de actividad registrada.
-- `numeric_id`: Identificador numérico del canal.
-- `dead_account`: Indicador de si la cuenta está inactiva (1 = sí, 0 = no).
-- `language`: Idioma principal del canal (por ejemplo, EN, FR, JA).
-- `affiliate`: Si el canal es afiliado (1 = sí, 0 = no).
+🎯 Objetivos
+Analizar la estructura de la red social de los delfines.
+Generar distintos modelos y evaluar su rendimiento sobre un conjunto de evaluación.
+Familiarizarse con los conceptos básicos de la teoría de grafos
+Familiarizarse con las librerías “NetworkX” y “Scikit-Learn” de Python.
+Seleccionar el modelo que realice una mejor clasificación.
 
-Formato original: `.csv`  
-Fuente: Datos simulados para fines académicos y de análisis.
+⚙️ Herramientas y tecnologías
+Python (NetworkX, Pandas, Scikit-learn)
 
-## 🎯 Objetivos
-
-- Analizar la estructura de la red social de los delfines.
-- Generar distintos modelos y evaluar su rendimiento sobre un conjunto de evaluación.
-- Familiarizarse con los conceptos básicos de la teoría de grafos 
-- Familiarizarse con las librerías “NetworkX” y “Scikit-Learn” de Python. 
-- Seleccionar el modelo que realice una mejor clasificación.
-
-## ⚙️ Herramientas y tecnologías
-
-- **Python** (NetworkX, Pandas, Scikit-learn)
-
-## 🔍 Metodología
-
+🔍 Metodología
 Posteriormente se expondrá como se ha trabajado.
 
-## 🤝 Créditos
-
+🤝 Créditos
 Dataset escogido de la plataforma https://github.com/benedekrozemberczki/datasets
 
