@@ -1,6 +1,6 @@
 # Twitch Social Network - Portugal
 
-Este dataset representa la red social de usuarios de Twitch que transmiten en portugués, recopilada en mayo de 2018. Cada nodo representa un usuario de Twitch, y cada arista representa una amistad mutua entre streamers.
+Este dataset representa la red social de usuarios de Twitch que transmiten en portugués. Cada nodo representa un usuario de Twitch, y cada arista representa una amistad mutua entre streamers.
 
 ## 📊 Dataset
 
@@ -19,7 +19,7 @@ Este dataset incluye datos tabulares de canales de Twitch que transmiten en **po
 
 - **Formato:** `.csv`  
 - **Tamaño:** 1,912 filas (canales), 6 columnas (atributos)  
-- **Fuente:** Datos extraídos de la red social de Twitch Portugal (mayo de 2018)  
+- **Fuente:** Datos extraídos de la red social de Twitch Portugal
 - **Tarea supervisada:** Clasificación binaria (`partner`)
 
 ## 🎯 Objetivos
@@ -33,10 +33,6 @@ Este dataset incluye datos tabulares de canales de Twitch que transmiten en **po
 ## ⚙️ Herramientas y tecnologías
 
 - **Python** (NetworkX, Pandas, Scikit-learn)
-
-## 🔍 Metodología
-
-Posteriormente se expondrá como se ha trabajado.
 
 ## 🤝 Créditos
 
